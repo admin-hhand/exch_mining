@@ -1,0 +1,8 @@
+{
+  "upload_serv": {
+    "host": "localhost",
+    "port": 5432,
+    "user": "autoupload",
+    "password": "securepassword"
+  }
+}
